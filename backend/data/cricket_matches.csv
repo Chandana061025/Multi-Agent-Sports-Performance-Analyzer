@@ -1,0 +1,51 @@
+player_name,team,runs,balls,fours,sixes,strike_rate,wickets,overs,runs_conceded,economy,maidens,catches,vo2_max,sprint_30m_sec,strength_index
+Virat Kohli,India,82,58,8,2,141.4,0,0,0,0.0,0,1,46,4.2,77
+Rohit Sharma,India,65,45,7,3,144.4,0,0,0,0.0,0,0,47,4.3,80
+Babar Azam,Pakistan,71,52,6,2,136.5,0,0,0,0.0,0,1,48,4.4,83
+Kane Williamson,New Zealand,58,48,5,1,120.8,0,0,0,0.0,0,2,49,4.5,86
+Steve Smith,Australia,67,55,6,1,121.8,0,0,0,0.0,0,1,50,4.6,78
+Joe Root,England,75,62,8,0,120.9,0,0,0,0.0,0,0,51,4.2,81
+David Warner,Australia,89,51,10,4,174.5,0,0,0,0.0,0,1,52,4.3,84
+Jos Buttler,England,95,53,8,6,179.2,0,0,0,0.0,0,0,46,4.4,87
+Quinton de Kock,South Africa,78,49,9,3,159.2,0,0,0,0.0,0,2,47,4.5,79
+KL Rahul,India,54,42,5,2,128.6,0,0,0,0.0,0,1,48,4.6,82
+Shikhar Dhawan,India,62,48,7,1,129.2,0,0,0,0.0,0,0,49,4.2,85
+Faf du Plessis,South Africa,51,41,6,1,124.4,0,0,0,0.0,0,1,50,4.3,77
+Aaron Finch,Australia,73,46,8,3,158.7,0,0,0,0.0,0,0,51,4.4,80
+Jonny Bairstow,England,86,52,9,4,165.4,0,0,0,0.0,0,1,52,4.5,83
+Glenn Maxwell,Australia,68,38,4,6,178.9,1,2,18,9.0,0,1,46,4.6,86
+Hardik Pandya,India,45,28,3,3,160.7,2,4,35,8.75,0,0,47,4.2,78
+Ben Stokes,England,52,41,5,2,126.8,1,3,28,9.33,0,1,48,4.3,81
+Shakib Al Hasan,Bangladesh,48,39,4,2,123.1,3,4,31,7.75,0,1,49,4.4,84
+Ravindra Jadeja,India,34,26,3,1,130.8,2,4,29,7.25,0,2,50,4.5,87
+Moeen Ali,England,41,32,4,2,128.1,1,3,26,8.67,0,1,51,4.6,79
+Jasprit Bumrah,India,8,12,1,0,66.7,4,4,22,5.5,1,0,52,4.2,82
+Mitchell Starc,Australia,12,15,2,0,80.0,3,4,28,7.0,0,0,46,4.3,85
+Trent Boult,New Zealand,6,8,1,0,75.0,3,4,25,6.25,0,1,47,4.4,77
+Kagiso Rabada,South Africa,5,10,0,0,50.0,3,4,30,7.5,0,0,48,4.5,80
+Pat Cummins,Australia,18,16,2,1,112.5,2,4,32,8.0,0,1,49,4.6,83
+Mohammed Shami,India,10,14,1,0,71.4,3,4,27,6.75,1,0,50,4.2,86
+Rashid Khan,Afghanistan,15,12,1,1,125.0,4,4,24,6.0,0,0,51,4.3,78
+Yuzvendra Chahal,India,8,9,1,0,88.9,2,4,35,8.75,0,1,52,4.4,81
+Adam Zampa,Australia,7,10,0,0,70.0,2,4,31,7.75,0,0,46,4.5,84
+Adil Rashid,England,11,13,1,0,84.6,2,4,29,7.25,0,1,47,4.6,87
+Shreyas Iyer,India,64,47,6,2,136.2,0,0,0,0.0,0,1,48,4.2,79
+Rishabh Pant,India,78,44,7,4,177.3,0,0,0,0.0,0,2,49,4.3,82
+Suryakumar Yadav,India,87,42,6,7,207.1,0,0,0,0.0,0,1,50,4.4,85
+Mohammad Rizwan,Pakistan,68,51,7,2,133.3,0,0,0,0.0,0,2,51,4.5,77
+Devon Conway,New Zealand,59,46,6,1,128.3,0,0,0,0.0,0,1,52,4.6,80
+Dawid Malan,England,72,49,8,2,146.9,0,0,0,0.0,0,0,46,4.2,83
+Martin Guptill,New Zealand,71,45,8,3,157.8,0,0,0,0.0,0,1,47,4.3,86
+Eoin Morgan,England,42,31,3,2,135.5,0,0,0,0.0,0,0,48,4.4,78
+Ravichandran Ashwin,India,18,15,2,0,120.0,2,4,28,7.0,0,1,49,4.5,81
+Mohammad Nabi,Afghanistan,38,29,3,2,131.0,2,3,24,8.0,0,1,50,4.6,84
+Dwayne Bravo,West Indies,22,18,2,1,122.2,2,4,36,9.0,0,0,51,4.2,87
+Andre Russell,West Indies,48,26,3,4,184.6,1,2,22,11.0,0,1,52,4.3,79
+Kieron Pollard,West Indies,55,32,4,4,171.9,1,3,31,10.33,0,0,46,4.4,82
+Chris Gayle,West Indies,92,48,8,7,191.7,0,0,0,0.0,0,0,47,4.5,85
+AB de Villiers,South Africa,79,41,6,5,192.7,0,0,0,0.0,0,1,48,4.6,77
+Hashim Amla,South Africa,62,54,7,1,114.8,0,0,0,0.0,0,0,49,4.2,80
+Tamim Iqbal,Bangladesh,58,47,6,2,123.4,0,0,0,0.0,0,0,50,4.3,83
+Mushfiqur Rahim,Bangladesh,49,43,5,1,113.9,0,0,0,0.0,0,2,51,4.4,86
+Liton Das,Bangladesh,61,42,7,2,145.2,0,0,0,0.0,0,1,52,4.5,78
+Mustafizur Rahman,Bangladesh,4,7,0,0,57.1,3,4,29,7.25,0,0,46,4.6,81
