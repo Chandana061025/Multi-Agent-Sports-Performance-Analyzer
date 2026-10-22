@@ -1,6 +1,6 @@
-# Sports Performance Analyzer
+# Multi-Agent Sports Performance Analyzer for Player Evaluation and Prediction
 
-A complete, production-quality sports analytics platform that uses machine learning to analyze and compare player performance across Basketball, Football (Soccer), and Cricket.
+A web-based sports analytics application that analyzes player statistics across Basketball, Football (Soccer), and Cricket. It uses data processing techniques and machine learning to evaluate player performance and classify players into performance categories.
 
 ## Features
 
