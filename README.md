@@ -281,7 +281,7 @@ MIT License
 
 ## Contributors
 
-Built with Emergent AI
+my team mates are K.Vasavi and G.BhanuPrakash
 
 
 ### Physical Fitness Attributes
